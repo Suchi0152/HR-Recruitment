@@ -2,6 +2,10 @@
 
 An HR recruitment dashboard prototype built with React, TypeScript, and Vite. It includes candidate and job management, interview scheduling and screening rooms, hiring reports, HR chat, and an optional AI assistant.
 
+**Live demo:** [HR Recruitment](https://suchi0152.github.io/HR-Recruitment/)
+
+The public demo hosts the frontend only. AI assistant and OpenAI transcription requests require the optional FastAPI backend to be running and configured separately.
+
 ## Run the frontend
 
 Requirements: Node.js and npm.
